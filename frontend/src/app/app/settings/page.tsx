@@ -25,7 +25,7 @@ const sections = [
 
 type SectionId = (typeof sections)[number]["id"];
 
-const BARCODE_KEY = "bizpilot.barcodeMode";
+const BARCODE_KEY = "inventra.barcodeMode";
 
 export default function SettingsPage() {
   const {

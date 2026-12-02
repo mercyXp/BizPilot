@@ -14,7 +14,7 @@ class Settings(BaseSettings):
         extra="ignore",
     )
 
-    app_name: str = "BizPilot"
+    app_name: str = "Inventra"
     app_env: Literal["development", "test", "staging", "production"] = "development"
     api_v1_prefix: str = "/api/v1"
     secret_key: str = Field(default="change-me-in-development-only")
@@ -38,7 +38,7 @@ class Settings(BaseSettings):
     demo_enabled: bool = True
     demo_compact: bool = False
     resend_api_key: str = ""
-    resend_from_email: str = "BizPilot <noreply@localhost>"
+    resend_from_email: str = "Inventra <noreply@localhost>"
 
     @field_validator("secret_key")
     @classmethod

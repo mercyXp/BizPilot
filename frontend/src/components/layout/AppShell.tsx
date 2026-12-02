@@ -116,7 +116,7 @@ export function AppShell({ children }: { children: React.ReactNode }) {
           <div className="flex items-center gap-1.5">
             <span
               className="hidden items-center gap-1 rounded-md px-2 py-1 text-xs text-muted sm:inline-flex"
-              title="Light theme is the BizPilot default"
+              title="Light theme is the Inventra default"
             >
               <Sun className="h-3.5 w-3.5 text-brand" />
               <Moon className="h-3.5 w-3.5 opacity-30" />

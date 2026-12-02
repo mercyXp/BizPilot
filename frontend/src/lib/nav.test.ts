@@ -13,7 +13,7 @@ describe("store navigation", () => {
       "Expenses",
       "Store Assistants",
       "Store Reports",
-      "BizPilot AI",
+      "Inventra AI",
       "Compliance",
     ]);
     expect(settingsItem.href).toBe("/app/settings");

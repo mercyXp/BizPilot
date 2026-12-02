@@ -1,1 +1,1 @@
-"""BizPilot API package."""
+"""Inventra API package."""

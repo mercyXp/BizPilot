@@ -5,7 +5,7 @@ import { createContext, useCallback, useContext, useEffect, useMemo, useState, t
 import { apiFetch } from "@/lib/api";
 import { fallbackMessages, translate, type MessageCatalog } from "@/lib/i18n";
 
-const LOCALE_KEY = "bizpilot.locale";
+const LOCALE_KEY = "inventra.locale";
 
 type I18nState = {
   locale: string;

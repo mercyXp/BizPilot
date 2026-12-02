@@ -45,7 +45,7 @@ def test_delivery_mode_never_live_in_test() -> None:
             Settings(
                 app_env="production",
                 resend_api_key="re_live",
-                resend_from_email="BizPilot <a@b.c>",
+                resend_from_email="Inventra <a@b.c>",
                 bizpilot_app_password="app-secret",
             )
         )
@@ -98,7 +98,7 @@ async def test_send_email_calls_resend_outside_test(monkeypatch: pytest.MonkeyPa
     settings = Settings(
         app_env="development",
         resend_api_key="re_test_key",
-        resend_from_email="BizPilot <noreply@example.com>",
+        resend_from_email="Inventra <noreply@example.com>",
         public_app_url="https://app.example",
     )
     async with SessionLocal() as session:

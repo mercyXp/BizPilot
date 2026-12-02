@@ -23,6 +23,7 @@ const SOLUTIONS = [
   { href: "/#pos", label: "Point of sale" },
   { href: "/pricing#accounting", label: "Accounting" },
   { href: "/pricing#payroll", label: "Payroll" },
+  { href: "/download", label: "Android App (APK)" },
 ];
 
 export function SiteHeader({ active = "home" }: SiteHeaderProps) {
@@ -36,7 +37,7 @@ export function SiteHeader({ active = "home" }: SiteHeaderProps) {
           className="pointer-events-none absolute inset-y-0 right-0 w-1/3 bg-gradient-to-l from-brand-soft/90 via-brand-soft/40 to-transparent"
         />
         <div className="relative mx-auto flex h-[4.25rem] max-w-6xl items-center gap-4 px-4 sm:px-6">
-          <Link href="/" className="relative z-10 flex shrink-0 items-center" aria-label="BizPilot home">
+          <Link href="/" className="relative z-10 flex shrink-0 items-center" aria-label="Inventra home">
             <Logo height={36} priority />
           </Link>
 

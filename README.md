@@ -1,8 +1,11 @@
-# BizPilot
+# Inventra
 
-Multi-tenant business management SaaS. Initial market: Zambia. Default currency: ZMW.
+AI-powered, multi-industry business management SaaS platform unifying POS, inventory, sales, purchasing, accounting, employee management, and business analytics in one centralized system. Initial market: Zambia. Default currency: ZMW (Zambian Kwacha).
 
-This repository is a modular monolith: Next.js (`frontend/`) and FastAPI (`backend/`) sharing one PostgreSQL database.
+This repository contains:
+- `frontend/`: Next.js web application
+- `backend/`: FastAPI modular monolith API
+- `InventraAndroid/`: Offline-first Kotlin + Jetpack Compose Android POS & Business Management mobile app (Room + Supabase + WorkManager)
 
 ## Current phase
 

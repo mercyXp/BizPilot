@@ -50,13 +50,21 @@ function LogoCrop({
   );
 }
 
-export function LogoMark({ className, size = 32 }: { className?: string; size?: number }) {
+export function LogoMark({
+  className,
+  size = 32,
+  alt = "",
+}: {
+  className?: string;
+  size?: number;
+  alt?: string;
+}) {
   return (
     <LogoCrop
       region={MARK}
       height={size}
       width={size}
-      alt=""
+      alt={alt}
       className={className}
     />
   );
@@ -72,12 +80,20 @@ export function Logo({
   priority?: boolean;
 }) {
   return (
-    <LogoCrop
-      region={LOCKUP}
-      height={height}
-      alt="BizPilot"
-      className={className}
-      priority={priority}
-    />
+    <span className={cn("inline-flex items-center gap-2 align-middle", className)}>
+      <LogoCrop
+        region={MARK}
+        height={height}
+        width={height}
+        alt="Inventra"
+        priority={priority}
+      />
+      <span
+        className="font-bold tracking-tight text-ink"
+        style={{ fontSize: Math.round(height * 0.62), lineHeight: 1 }}
+      >
+        Inven<span className="text-brand">tra</span>
+      </span>
+    </span>
   );
 }

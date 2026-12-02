@@ -275,7 +275,7 @@ export function AuthProvider({ children }: { children: ReactNode }) {
   }, [refresh]);
 
   useEffect(() => {
-    if (!accessToken || !currentOrg || !user?.email.endsWith("@demo.bizpilot.local")) return;
+    if (!accessToken || !currentOrg || !user?.email.endsWith("@demo.inventra.local")) return;
     void loadContext(accessToken, currentOrg.id, branchId ?? undefined);
     void apiFetch("/api/v1/demo/snapshot", {
       accessToken,
@@ -288,7 +288,7 @@ export function AuthProvider({ children }: { children: ReactNode }) {
     });
   }, [accessToken, applyDemo, branchId, currentOrg, loadContext, user?.email]);
 
-  const isDemo = Boolean(demoSnapshot?.is_demo || user?.email.endsWith("@demo.bizpilot.local"));
+  const isDemo = Boolean(demoSnapshot?.is_demo || user?.email.endsWith("@demo.inventra.local"));
 
   const value = useMemo(
     () => ({

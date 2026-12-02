@@ -51,7 +51,7 @@ def test_production_settings_rewrite_to_app_role() -> None:
         database_url_sync="",
         bizpilot_app_password="app-secret",
         resend_api_key="re_test",
-        resend_from_email="BizPilot <noreply@example.com>",
+        resend_from_email="Inventra <noreply@example.com>",
         redis_url="redis://red-abc:6379",
     )
     assert "bizpilot_app" in settings.database_url

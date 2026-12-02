@@ -73,7 +73,7 @@ const features = [
   {
     icon: Sparkles,
     number: "06",
-    title: "BizPilot AI",
+    title: "Inventra AI",
     body: "Get AI-powered assistance and insights through supported business tools.",
     color: "bg-purple-50",
   },
@@ -286,7 +286,7 @@ export function LandingView({ apiOk }: { apiOk: boolean }) {
       <section className="relative isolate min-h-[680px] overflow-hidden">
         <SiteHeader active="home" />
 
-        {/* Replace this image with your BizPilot hero illustration */}
+        {/* Replace this image with your Inventra hero illustration */}
         <div
           aria-hidden="true"
           className="absolute inset-0 -z-20 bg-[url('/images/bizpilot-hero-illustration.png')] bg-cover bg-center opacity-20 blur-[3px]"
@@ -328,7 +328,7 @@ export function LandingView({ apiOk }: { apiOk: boolean }) {
               className="mt-6 max-w-lg text-base leading-7 text-secondary sm:text-lg"
             >
               From sales and inventory to purchasing, accounting and payroll,
-              BizPilot brings your retail operations together in one powerful
+              Inventra brings your retail operations together in one powerful
               platform built for businesses in Zambia.
             </motion.p>
 
@@ -342,6 +342,10 @@ export function LandingView({ apiOk }: { apiOk: boolean }) {
 
               <Button href="/demo" size="lg" variant="outline">
                 Explore live demo
+              </Button>
+
+              <Button href="/download" size="lg" variant="ghost">
+                Download Android APK
               </Button>
             </motion.div>
 
@@ -463,7 +467,7 @@ export function LandingView({ apiOk }: { apiOk: boolean }) {
         <div className="relative mx-auto grid max-w-7xl items-center gap-14 px-6 lg:grid-cols-2">
           <Reveal>
             <span className="rounded-full bg-brand-soft px-4 py-2 text-xs font-semibold text-brand-deep">
-              WHY BIZPILOT
+              WHY INVENTRA
             </span>
 
             <h2 className="mt-6 text-3xl font-bold leading-tight sm:text-4xl">
@@ -475,7 +479,7 @@ export function LandingView({ apiOk }: { apiOk: boolean }) {
 
             <p className="mt-5 max-w-lg text-base leading-7 text-secondary">
               Your business deserves more than scattered records and manual
-              processes. BizPilot gives you a connected view of your daily
+              processes. Inventra gives you a connected view of your daily
               operations so you can make better-informed decisions.
             </p>
 
@@ -498,7 +502,7 @@ export function LandingView({ apiOk }: { apiOk: boolean }) {
             </div>
 
             <Button href="/demo" className="mt-9" arrow>
-              Discover BizPilot
+              Discover Inventra
             </Button>
           </Reveal>
 
@@ -512,7 +516,7 @@ export function LandingView({ apiOk }: { apiOk: boolean }) {
                 <div className="flex items-center gap-3 border-b border-border pb-4">
                   <LogoMark size={32} />
                   <div>
-                    <p className="text-sm font-bold">BizPilot</p>
+                    <p className="text-sm font-bold">Inventra</p>
                     <p className="text-xs text-muted">Business dashboard</p>
                   </div>
                 </div>
@@ -702,7 +706,7 @@ export function LandingView({ apiOk }: { apiOk: boolean }) {
               <span className="block text-brand">Clearer operations.</span>
             </h2>
             <p className="mt-5 max-w-lg text-sm leading-7 text-secondary">
-              BizPilot is designed around the day-to-day needs of businesses
+              Inventra is designed around the day-to-day needs of businesses
               operating in Zambia, with ZMW as the default currency and
               business tools designed for retail operations.
             </p>
@@ -747,7 +751,7 @@ export function LandingView({ apiOk }: { apiOk: boolean }) {
 
               <p className="mx-auto mt-5 max-w-xl text-sm leading-7 text-white/80 sm:text-base">
                 Bring your sales, inventory, purchasing, accounting and
-                operations together with BizPilot.
+                operations together with Inventra.
               </p>
 
               <div className="mt-9 flex flex-wrap justify-center gap-3">
@@ -756,7 +760,7 @@ export function LandingView({ apiOk }: { apiOk: boolean }) {
                   size="lg"
                   className="bg-white text-brand hover:bg-brand-soft"
                 >
-                  Start using BizPilot <ArrowRight className="ml-2 h-4 w-4" />
+                  Start using Inventra <ArrowRight className="ml-2 h-4 w-4" />
                 </Button>
 
                 <Button

@@ -4,8 +4,8 @@ import { SiteFooter } from "@/components/marketing/SiteFooter";
 import { SiteHeader } from "@/components/marketing/SiteHeader";
 
 export const metadata: Metadata = {
-  title: "About Us · BizPilot",
-  description: "BizPilot is a Zambia-first operations platform for shops that need honest books.",
+  title: "About Us · Inventra",
+  description: "Inventra is a Zambia-first AI-powered operations platform for shops that need honest books.",
 };
 
 export default function AboutPage() {
@@ -18,7 +18,7 @@ export default function AboutPage() {
           Built for shops that keep their own books.
         </h1>
         <p className="mt-4 text-base leading-relaxed text-secondary">
-          BizPilot is a Zambia-first operations platform for sales, inventory, expenses, accounting
+          Inventra is a Zambia-first operations platform for sales, inventory, expenses, accounting
           and payroll. Teal is the brand. Colour elsewhere means status, risk or insight.
         </p>
         <p className="mt-4 text-base leading-relaxed text-secondary">

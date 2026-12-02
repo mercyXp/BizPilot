@@ -6,7 +6,7 @@ import { SiteHeader } from "@/components/marketing/SiteHeader";
 import { PricingContent } from "./pricing-content";
 
 export const metadata: Metadata = {
-  title: "Pricing · BizPilot",
+  title: "Pricing · Inventra",
   description: "POS, accounting and payroll plans for businesses in Zambia, billed in ZMW.",
 };
 

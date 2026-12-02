@@ -1,4 +1,4 @@
-# BizPilot frontend design system
+# Inventra frontend design system
 
 Light theme only. Teal is the brand. Other colour is semantic.
 

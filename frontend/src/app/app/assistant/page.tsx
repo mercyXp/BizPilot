@@ -21,7 +21,7 @@ export default function AssistantPage() {
   return (
     <div>
       <PageHeader
-        title="BizPilot AI"
+        title="Inventra AI"
         description="Grok answers only by calling tools. Animation never implies success before the API does."
         actions={<AiAvailability available />}
       />

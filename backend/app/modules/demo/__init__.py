@@ -1,4 +1,4 @@
-"""Industry demo centre: isolated tenants, shared BizPilot services."""
+"""Industry demo centre: isolated tenants, shared Inventra services."""
 
 from app.modules.demo.constants import DEMO_ROLES, DEMO_SLUG
 

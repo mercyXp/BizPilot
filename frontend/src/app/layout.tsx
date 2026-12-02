@@ -13,8 +13,8 @@ const inter = Inter({
 });
 
 export const metadata: Metadata = {
-  title: "BizPilot",
-  description: "Multi-tenant business management for Zambia and beyond",
+  title: "Inventra",
+  description: "AI-powered, multi-industry business management SaaS for Zambia and beyond",
   icons: {
     icon: "/logo/BizPilot_logo.png",
   },

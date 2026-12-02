@@ -1,6 +1,6 @@
-# BizPilot — Central Technical Record
+# Inventra — Central Technical Record
 
-**Product:** BizPilot  
+**Product:** Inventra  
 **Status:** Phases 1–9 plus live demo, operational reporting, i18n/industry packs, and production checklist/CI  
 **Last updated:** 2026-11-20  
 **Market (initial):** Zambia  

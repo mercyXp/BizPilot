@@ -13,5 +13,5 @@ dependencyResolutionManagement {
     }
 }
 
-rootProject.name = "BizPilot"
+rootProject.name = "Inventra"
 include(":app")

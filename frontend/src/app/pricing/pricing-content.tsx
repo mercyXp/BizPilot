@@ -249,7 +249,7 @@ export function PricingContent() {
           </p>
           <div className="mt-4 grid gap-8 rounded-3xl border border-border bg-surface p-6 shadow-card sm:p-8 lg:grid-cols-2">
             <div>
-              <h2 className="text-2xl font-bold text-ink">Add BizPilot Accounting</h2>
+              <h2 className="text-2xl font-bold text-ink">Add Inventra Accounting</h2>
               <p className="mt-3 leading-relaxed text-secondary">
                 Full bookkeeping run for you and kept on our cloud. We give you your own login,
                 set it up and keep it backed up. Add it to any POS plan, or take it on its own
@@ -273,7 +273,7 @@ export function PricingContent() {
             </div>
             <div className="flex flex-col justify-between rounded-2xl bg-canvas p-6">
               <div>
-                <p className="text-sm font-medium text-muted">BizPilot Accounting</p>
+                <p className="text-sm font-medium text-muted">Inventra Accounting</p>
                 <p className="mt-2 text-4xl font-bold tracking-tight text-ink">
                   from {formatKw(ACCOUNTING_ADDON_KW)}
                 </p>
@@ -303,7 +303,7 @@ export function PricingContent() {
           </p>
           <div className="mt-4 grid gap-8 rounded-3xl border border-border bg-surface p-6 shadow-card sm:p-8 lg:grid-cols-2">
             <div>
-              <h2 className="text-2xl font-bold text-ink">BizPilot Payroll</h2>
+              <h2 className="text-2xl font-bold text-ink">Inventra Payroll</h2>
               <p className="mt-3 leading-relaxed text-secondary">
                 Run payroll every month, with PAYE, NAPSA and NHIMA worked out from rates you
                 configure. Your staff get their payslips by email. You do not need a POS plan to
@@ -327,7 +327,7 @@ export function PricingContent() {
             </div>
             <div className="flex flex-col justify-between rounded-2xl bg-canvas p-6">
               <div>
-                <p className="text-sm font-medium text-muted">BizPilot Payroll</p>
+                <p className="text-sm font-medium text-muted">Inventra Payroll</p>
                 <p className="mt-2 text-4xl font-bold tracking-tight text-ink">
                   {formatKw(PAYROLL_PER_EMPLOYEE_KW)}
                 </p>

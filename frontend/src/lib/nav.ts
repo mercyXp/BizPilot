@@ -89,7 +89,7 @@ export const navGroups: NavGroup[] = [
     ],
   },
   {
-    label: "BizPilot AI",
+    label: "Inventra AI",
     items: [{ href: "/app/assistant", label: "Assistant", icon: "assistant", permission: "ai.use" }],
   },
   {

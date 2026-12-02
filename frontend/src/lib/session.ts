@@ -1,5 +1,5 @@
-const CSRF_KEY = "bizpilot_csrf";
-const ORG_KEY = "bizpilot_org";
+const CSRF_KEY = "inventra_csrf";
+const ORG_KEY = "inventra_org";
 
 export function getCsrfToken(): string | null {
   if (typeof window === "undefined") return null;
@@ -27,9 +27,9 @@ export function clearStoredOrgId(): void {
   window.localStorage.removeItem(ORG_KEY);
 }
 
-const BRANCH_KEY = "bizpilot_branch";
-const DEMO_ROLE_KEY = "bizpilot_demo_role";
-const DEMO_TOUR_KEY = "bizpilot_demo_tour_done";
+const BRANCH_KEY = "inventra_branch";
+const DEMO_ROLE_KEY = "inventra_demo_role";
+const DEMO_TOUR_KEY = "inventra_demo_tour_done";
 
 export function getStoredBranchId(): string | null {
   if (typeof window === "undefined") return null;

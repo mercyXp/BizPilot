@@ -1,4 +1,4 @@
-# BizPilot API + Postgres + Redis on Render.
+# Inventra API + Postgres + Redis on Render.
 # Dashboard: New + Blueprint → this repo. Region is immutable after create.
 # https://dashboard.render.com/blueprints
 
@@ -36,7 +36,7 @@ services:
       - key: APP_ENV
         value: production
       - key: APP_NAME
-        value: BizPilot
+        value: Inventra
       - key: DEMO_ENABLED
         value: "false"
       - key: SECRET_KEY

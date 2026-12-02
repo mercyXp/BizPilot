@@ -45,7 +45,7 @@ async def roles(settings: Settings = Depends(get_settings)) -> dict:
     centre = demo.public_centre()
     return {
         "business": {
-            "name": "BizPilot Demo Centre",
+            "name": "Inventra Demo Centre",
             "tagline": "Industry → business → branch → role",
             "currency": "ZMW",
         },

@@ -14,7 +14,7 @@ from app.models.email import OutboundEmail
 
 logger = logging.getLogger(__name__)
 
-_BRAND = "BizPilot"
+_BRAND = "Inventra"
 
 
 def render_email(template: str, payload: dict) -> tuple[str, str]:
@@ -51,7 +51,7 @@ def render_email(template: str, payload: dict) -> tuple[str, str]:
         )
     return (
         f"{_BRAND} notification",
-        _wrap("<p>You have a new notification in BizPilot.</p>"),
+        _wrap("<p>You have a new notification in Inventra.</p>"),
     )
 
 

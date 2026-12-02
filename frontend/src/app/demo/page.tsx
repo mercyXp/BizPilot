@@ -109,7 +109,7 @@ export default function DemoAccessPage() {
       />
 
       <header className="relative z-10 mx-auto flex max-w-5xl items-center px-4 py-5 sm:px-6">
-        <Link href="/" aria-label="BizPilot home">
+        <Link href="/" aria-label="Inventra home">
           <Logo height={36} />
         </Link>
       </header>
@@ -120,11 +120,11 @@ export default function DemoAccessPage() {
           Interactive demo
         </p>
         <h1 className="mt-6 text-4xl font-semibold tracking-tight text-slate-900 sm:text-5xl">
-          Explore BizPilot
+          Explore Inventra
           <span className="block text-brand">in action.</span>
         </h1>
         <p className="mx-auto mt-4 max-w-xl text-base text-slate-600">
-          Choose an industry. Explore real businesses and experience BizPilot from different user
+          Choose an industry. Explore real businesses and experience Inventra from different user
           roles. No registration required.
         </p>
 
@@ -276,7 +276,7 @@ function DemoCentreFooter() {
       </div>
       <div className="border-t border-white/10 px-6 py-4 text-xs text-white/60">
         <div className="mx-auto flex max-w-6xl flex-col gap-2 sm:flex-row sm:justify-between">
-          <p>© 2026 BizPilot. All rights reserved.</p>
+          <p>© 2026 Inventra. All rights reserved.</p>
           <p>Privacy Policy | Terms of Service</p>
         </div>
       </div>

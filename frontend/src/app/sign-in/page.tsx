@@ -43,7 +43,7 @@ export default function SignInPage() {
   }
 
   return (
-    <AuthShell title="Sign in" subtitle="Use your BizPilot account to open your organizations.">
+    <AuthShell title="Sign in" subtitle="Use your Inventra account to open your organizations.">
       <form className="space-y-4" onSubmit={onSubmit}>
         <Field label="Email">
           <input className={inputClassName} name="email" type="email" required />

@@ -37,7 +37,7 @@ async def test_demo_roles_are_public(client: AsyncClient) -> None:
 @pytest.mark.asyncio
 async def test_owner_enters_shared_mwamba_tenant(client: AsyncClient) -> None:
     body = await enter(client, "owner")
-    assert body["user"]["email"] == "mwamba.owner@demo.bizpilot.local"
+    assert body["user"]["email"] == "mwamba.owner@demo.inventra.local"
     assert body["demo"]["organization"]["name"] == "Mwamba Retail Group"
     assert body["demo"]["kpis"]["branches"] == 3
     assert body["demo"]["kpis"]["products"] >= 12
@@ -116,7 +116,7 @@ async def test_role_switch_stays_on_same_business(client: AsyncClient) -> None:
     )
     assert switched.status_code == 200, switched.text
     body = switched.json()
-    assert body["user"]["email"] == "mwamba.manager@demo.bizpilot.local"
+    assert body["user"]["email"] == "mwamba.manager@demo.inventra.local"
     assert body["demo"]["organization"]["id"] == org_id
 
 
@@ -129,7 +129,7 @@ async def test_pharmacy_tenant_is_isolated_from_grocery(client: AsyncClient) -> 
     )
     assert pharmacy.status_code == 200, pharmacy.text
     body = pharmacy.json()
-    assert body["user"]["email"] == "medplus.owner@demo.bizpilot.local"
+    assert body["user"]["email"] == "medplus.owner@demo.inventra.local"
     assert body["demo"]["organization"]["name"] == "MedPlus Pharmacy"
     assert body["demo"]["organization"]["id"] != grocery["demo"]["organization"]["id"]
     assert body["demo"]["preferred_branch_id"]

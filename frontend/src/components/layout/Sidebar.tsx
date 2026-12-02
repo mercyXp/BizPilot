@@ -70,7 +70,7 @@ export function Sidebar({
       )}
     >
       <div className={cn("flex items-center gap-2 border-b border-border px-3 py-3", collapsed && "justify-center px-2")}>
-        <Link href="/app" className="block min-w-0" aria-label="BizPilot home">
+        <Link href="/app" className="block min-w-0" aria-label="Inventra home">
           {collapsed ? <LogoMark size={32} /> : <Logo height={28} />}
         </Link>
       </div>

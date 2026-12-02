@@ -8,7 +8,7 @@ async def test_root_health(client: AsyncClient) -> None:
     assert response.status_code == 200
     body = response.json()
     assert body["status"] == "ok"
-    assert body["service"] == "BizPilot"
+    assert body["service"] == "Inventra"
     assert "stack" not in body
     assert "traceback" not in body
 

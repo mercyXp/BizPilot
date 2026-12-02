@@ -17,9 +17,9 @@ afterEach(() => {
 });
 
 describe("marketing header", () => {
-  it("uses the official PNG lockup and See Demo, not Book a Demo", () => {
+  it("uses the official compass mark, Inventra branding, and See Demo", () => {
     render(<SiteHeader active="home" />);
-    const logo = screen.getByAltText("BizPilot");
+    const logo = screen.getByAltText("Inventra");
     expect(logo.getAttribute("src")).toBe(LOGO_SRC);
     expect(LOGO_SRC).toBe("/logo/BizPilot_logo.png");
     const demoLinks = screen.getAllByRole("link", { name: "See Demo" });

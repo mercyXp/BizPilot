@@ -11,7 +11,7 @@ from argon2.exceptions import VerifyMismatchError
 from app.core.config import Settings
 
 password_hasher = PasswordHasher()
-_DUMMY_HASH = password_hasher.hash("bizpilot-dummy-password-not-used")
+_DUMMY_HASH = password_hasher.hash("inventra-dummy-password-not-used")
 
 
 def hash_password(password: str) -> str:

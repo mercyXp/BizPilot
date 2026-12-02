@@ -369,7 +369,7 @@ async def create_invitation(
 
     settings = get_settings()
     organization = await session.get(Organization, ctx.organization_id)
-    org_name = organization.name if organization is not None else "BizPilot"
+    org_name = organization.name if organization is not None else "Inventra"
     accept_url = f"{settings.public_app_url.rstrip('/')}/accept-invite?token={raw}"
     await send_email(
         session,

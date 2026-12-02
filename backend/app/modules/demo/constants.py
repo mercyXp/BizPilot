@@ -2,7 +2,7 @@ from typing import TypedDict
 
 from app.modules.demo.catalog import BUSINESSES, business_by_slug
 
-DEMO_EMAIL_DOMAIN = "demo.bizpilot.local"
+DEMO_EMAIL_DOMAIN = "demo.inventra.local"
 DEMO_SLUG = "mwamba"
 DEMO_ORG_NAME = BUSINESSES[DEMO_SLUG]["name"]
 DEMO_LEGAL_NAME = BUSINESSES[DEMO_SLUG]["legal_name"]

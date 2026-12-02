@@ -19,7 +19,7 @@ export function AuthShell({
 }) {
   return (
     <main className="mx-auto flex min-h-screen max-w-md flex-col justify-center px-6 py-12">
-      <Link href="/" className="w-fit" aria-label="BizPilot home">
+      <Link href="/" className="w-fit" aria-label="Inventra home">
         <Logo height={40} priority />
       </Link>
       <h1 className="mt-6 text-2xl font-semibold tracking-tight text-ink">{title}</h1>
