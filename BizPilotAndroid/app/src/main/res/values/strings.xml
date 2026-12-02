@@ -1,0 +1,16 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">BizPilot</string>
+    <string name="login">Sign In</string>
+    <string name="signup">Create Account</string>
+    <string name="email">Email</string>
+    <string name="password">Password</string>
+    <string name="continue_with_google">Continue with Google</string>
+    <string name="inventory">Inventory</string>
+    <string name="sales">Sales</string>
+    <string name="stock_update">Update Stock</string>
+    <string name="add_product">Add Product</string>
+    <string name="offline">You are offline. Changes will sync when online.</string>
+    <string name="syncing">Syncing…</string>
+    <string name="synced">All changes synced</string>
+</resources>
